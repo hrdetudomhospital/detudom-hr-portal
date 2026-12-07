@@ -1,0 +1,265 @@
+/* ====================================== */
+/* =========Code ส่วนของ Section Layout & Header =============== */
+/* ====================================== */
+.sectionWrapper {
+  padding: 4.5rem 1.25rem;
+  background-color: var(--colorWhite);
+  border-top: 1px solid var(--colorSlate200);
+}
+
+.container {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.sectionBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorGold50);
+  color: #92400e;
+  border: 1px solid #fde047;
+  font-family: var(--fontHeading);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.sectionTitle {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.sectionSubtitle {
+  font-size: 0.96rem;
+  color: var(--colorSlate500);
+  line-height: 1.65;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Vision & Mission Cards =============== */
+/* ====================================== */
+.visionMissionGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .visionMissionGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.visionCard,
+.missionCard {
+  border-radius: var(--radiusLg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: var(--shadowCard);
+}
+
+.visionCard {
+  background: linear-gradient(135deg, var(--colorEmerald950) 0%, var(--colorEmerald800) 100%);
+  color: var(--colorWhite);
+  border-bottom: 4px solid var(--colorGold500);
+}
+
+.missionCard {
+  background-color: var(--colorSlate50);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorSlate900);
+}
+
+.vmHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.vmIconGold,
+.vmIconEmerald {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radiusMd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.vmIconGold {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--colorGold300);
+}
+
+.vmIconEmerald {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+}
+
+.vmTag {
+  font-family: var(--fontHeading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+}
+
+.vmTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.vmBodyText {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--colorGold50);
+}
+
+.missionList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: 0.94rem;
+  color: var(--colorSlate700);
+}
+
+.missionList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  line-height: 1.55;
+}
+
+.checkIcon {
+  color: var(--colorEmerald700);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ 4 Divisions Grid =============== */
+/* ====================================== */
+.divisionsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.divisionsHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.divisionsHeading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.locationPill {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+  font-family: var(--fontHeading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radiusFull);
+}
+
+.divisionsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+@media (min-width: 768px) {
+  .divisionsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.divisionCard {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusLg);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  box-shadow: var(--shadowCard);
+  transition: border-color 0.2s ease;
+}
+
+.divisionCard:hover {
+  border-color: var(--colorEmerald600);
+}
+
+.divisionCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.divisionIconBox {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divisionNumber {
+  font-family: var(--fontHeading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--colorGold600);
+}
+
+.divisionTitle {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.divisionEng {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--colorSlate500);
+}
+
+.respList {
+  margin-top: 0.35rem;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: var(--colorSlate700);
+  line-height: 1.55;
+}

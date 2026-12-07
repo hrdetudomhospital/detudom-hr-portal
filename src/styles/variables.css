@@ -1,0 +1,50 @@
+/* ====================================== */
+/* =========Code ส่วนของ CI Color Palette (Emerald & Royal Gold) =============== */
+/* ====================================== */
+:root {
+  /* สีเขียวเข้มโรงพยาบาล (Emerald Green) */
+  --colorEmerald950: #08271a;
+  --colorEmerald900: #0f3d29;
+  --colorEmerald800: #145338;
+  --colorEmerald700: #1b6b48;
+  --colorEmerald600: #22855a;
+  --colorEmerald50: #ecfdf5;
+
+  /* สีทอง (Royal Gold Accent) */
+  --colorGold600: #eab308;
+  --colorGold500: #facc15;
+  --colorGold300: #fde047;
+  --colorGold50: #fefce8;
+
+  /* พื้นหลังและตัวอักษรสะอาดตา */
+  --colorWhite: #ffffff;
+  --colorSlate50: #f8fafc;
+  --colorSlate100: #f1f5f9;
+  --colorSlate200: #e2e8f0;
+  --colorSlate500: #64748b;
+  --colorSlate700: #334155;
+  --colorSlate900: #0f172a;
+
+  /* สีสถานะแจ้งเตือน */
+  --colorDanger: #dc2626;
+  --colorDangerBg: #fef2f2;
+  --colorSuccess: #16a34a;
+
+  /* ====================================== */
+  /* =========Code ส่วนของ Typography & Spacing Tokens =============== */
+  /* ====================================== */
+  --fontHeading: 'Prompt', sans-serif;
+  --fontBody: 'Sarabun', sans-serif;
+
+  --containerMaxWidth: 1240px;
+  --radiusSm: 6px;
+  --radiusMd: 12px;
+  --radiusLg: 18px;
+  --radiusFull: 9999px;
+
+  --shadowCard: 0 4px 20px rgba(8, 39, 26, 0.06);
+  --shadowElevated: 0 12px 32px rgba(8, 39, 26, 0.14);
+
+  --zNavbar: 100;
+  --zModal: 1000;
+}

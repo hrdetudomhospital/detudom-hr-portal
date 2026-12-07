@@ -1,0 +1,372 @@
+/* ====================================== */
+/* =========Code ส่วนของ Section Layout & Header =============== */
+/* ====================================== */
+.sectionWrapper {
+  padding: 4.5rem 1.25rem;
+  background-color: var(--colorSlate50);
+  border-top: 1px solid var(--colorSlate200);
+}
+
+.container {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.sectionBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+  font-family: var(--fontHeading);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.sectionTitle {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.sectionSubtitle {
+  font-size: 0.96rem;
+  color: var(--colorSlate500);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Tabs & Search Controls =============== */
+/* ====================================== */
+.controlsBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--colorWhite);
+  padding: 1rem;
+  border-radius: var(--radiusLg);
+  border: 1px solid var(--colorSlate200);
+  box-shadow: var(--shadowCard);
+}
+
+.tabsGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tabBtn,
+.tabBtnActive {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: var(--radiusMd);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.tabBtn {
+  background-color: var(--colorSlate100);
+  color: var(--colorSlate700);
+}
+
+.tabBtn:hover {
+  background-color: var(--colorSlate200);
+}
+
+.tabBtnActive {
+  background-color: var(--colorEmerald900);
+  color: var(--colorWhite);
+}
+
+.searchBox {
+  position: relative;
+  flex: 1;
+  min-width: 260px;
+  max-width: 420px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--colorSlate500);
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.62rem 0.9rem 0.62rem 2.45rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusMd);
+  font-family: var(--fontBody);
+  font-size: 0.9rem;
+  color: var(--colorSlate900);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--colorEmerald600);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Staff PIN Gate & Unlocked Banner =============== */
+/* ====================================== */
+.pinGateCard {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorGold500);
+  border-top: 5px solid var(--colorGold600);
+  border-radius: var(--radiusLg);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  max-width: 560px;
+  margin: 0.5rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  box-shadow: var(--shadowCard);
+}
+
+.pinIconCircle {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorGold50);
+  color: #b45309;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pinGateTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.pinGateDesc {
+  font-size: 0.9rem;
+  color: var(--colorSlate500);
+  line-height: 1.6;
+}
+
+.pinForm {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+  width: 100%;
+}
+
+.pinInput {
+  width: 190px;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusMd);
+  text-align: center;
+  font-family: var(--fontHeading);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.pinInput:focus {
+  outline: none;
+  border-color: var(--colorEmerald700);
+}
+
+.pinSubmitBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorEmerald900);
+  color: var(--colorWhite);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pinErrorText {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--colorDanger);
+}
+
+.unlockedBanner {
+  background-color: var(--colorEmerald50);
+  border: 1px solid #a7f3d0;
+  border-radius: var(--radiusMd);
+  padding: 0.85rem 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--colorEmerald900);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.unlockedInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.relockBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radiusSm);
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorSlate700);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Document Cards Grid =============== */
+/* ====================================== */
+.docsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+@media (min-width: 768px) {
+  .docsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.docCard {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusLg);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadowCard);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.docCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--colorEmerald600);
+}
+
+.docCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.badgePublic,
+.badgeInternal {
+  font-family: var(--fontHeading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radiusFull);
+}
+
+.badgePublic {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+}
+
+.badgeInternal {
+  background-color: var(--colorGold50);
+  color: #92400e;
+}
+
+.updatedDate {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  color: var(--colorSlate500);
+}
+
+.docTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+  line-height: 1.5;
+}
+
+.downloadActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--colorSlate100);
+}
+
+.pdfBtn,
+.wordBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--radiusMd);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.pdfBtn {
+  background-color: var(--colorEmerald900);
+  color: var(--colorWhite);
+}
+
+.wordBtn {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.pdfBtn:hover,
+.wordBtn:hover {
+  opacity: 0.9;
+}
+
+.emptyStateBox {
+  background-color: var(--colorWhite);
+  border: 1px dashed var(--colorSlate200);
+  border-radius: var(--radiusLg);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--colorSlate500);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}

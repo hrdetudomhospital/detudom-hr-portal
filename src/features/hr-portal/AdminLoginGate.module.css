@@ -1,0 +1,113 @@
+/* ====================================== */
+/* =========Code ส่วนของ Login Gate Container & Card =============== */
+/* ====================================== */
+.gateWrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--colorEmerald950) 0%, var(--colorEmerald800) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.loginCard {
+  background-color: var(--colorWhite);
+  border-top: 5px solid var(--colorGold600);
+  border-radius: var(--radiusLg);
+  width: 100%;
+  max-width: 430px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.iconCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 0.86rem;
+  color: var(--colorSlate500);
+  text-align: center;
+}
+
+.loginForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--fontHeading);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--colorSlate700);
+}
+
+.input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusMd);
+  font-family: var(--fontBody);
+  font-size: 0.92rem;
+}
+
+.errorText {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--colorDanger);
+  text-align: center;
+}
+
+.submitBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.2rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorGold600);
+  color: var(--colorEmerald950);
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: transparent;
+  color: var(--colorSlate500);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}

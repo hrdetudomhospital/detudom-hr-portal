@@ -1,0 +1,330 @@
+/* ====================================== */
+/* =========Code ส่วนของ Hero Layout & Banner =============== */
+/* ====================================== */
+.heroSection {
+  padding: 2rem 1.25rem 1.5rem;
+  background-color: #f8fafc;
+}
+
+.heroContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.mainBannerCard {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 55%, #047857 100%);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  color: #ffffff;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  box-shadow: 0 18px 40px rgba(6, 78, 59, 0.16);
+}
+
+.bannerLeftColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.taglinePill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(253, 224, 71, 0.35);
+  color: #fde047;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.heroHeadline {
+  margin: 0;
+  font-size: 2.35rem;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+}
+
+.heroSubcopy {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #d1fae5;
+  max-width: 580px;
+}
+
+.ctaButtonsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+.primaryYellowBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.85rem;
+  border: none;
+  background-color: #eab308;
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.primaryYellowBtn:hover {
+  background-color: #facc15;
+  transform: translateY(-1px);
+}
+
+.countChip {
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background-color: #064e3b;
+  color: #fde047;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.secondaryGlassBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.secondaryGlassBtn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Hospital Workforce Card =============== */
+/* ====================================== */
+.workforceGlassCard {
+  background-color: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.workforceHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.workforceSub {
+  font-size: 0.8rem;
+  color: #a7f3d0;
+}
+
+.workforceTitle {
+  margin: 0.15rem 0 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.workforceIconBox {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fde047;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.statBox {
+  background-color: rgba(6, 40, 29, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.85rem;
+  padding: 0.85rem 1rem;
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.78rem;
+  color: #d1fae5;
+}
+
+.statValueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.statNumberHighlight {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #fde047;
+}
+
+.statNumber {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.statUnit {
+  font-size: 0.82rem;
+  color: #a7f3d0;
+}
+
+.workforceFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.8rem;
+  color: #a7f3d0;
+}
+
+.orgStructureLinkBtn {
+  background: none;
+  border: none;
+  color: #fde047;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.4rem;
+  transition: background-color 0.2s ease;
+}
+
+.orgStructureLinkBtn:hover {
+  background-color: rgba(253, 224, 71, 0.14);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ 4 Quick Access Cards =============== */
+/* ====================================== */
+.quickCardsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.quickCard {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1rem 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.quickCard:hover {
+  transform: translateY(-2px);
+  border-color: #10b981;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.quickIconGreen,
+.quickIconAmber,
+.quickIconBlue,
+.quickIconSlate {
+  width: 42px;
+  height: 42px;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.quickIconGreen {
+  background-color: #ecfdf5;
+  color: #059669;
+}
+
+.quickIconAmber {
+  background-color: #fffbeb;
+  color: #d97706;
+}
+
+.quickIconBlue {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.quickIconSlate {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.quickTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.quickTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.quickSub {
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+@media (max-width: 960px) {
+  .mainBannerCard {
+    grid-template-columns: 1fr;
+    padding: 1.75rem;
+  }
+
+  .quickCardsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .heroHeadline {
+    font-size: 1.75rem;
+  }
+
+  .quickCardsGrid {
+    grid-template-columns: 1fr;
+  }
+}

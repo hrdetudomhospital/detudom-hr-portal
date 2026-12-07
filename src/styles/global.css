@@ -1,0 +1,54 @@
+/* ====================================== */
+/* =========Code ส่วนของ Global Reset & Base Rules =============== */
+/* ====================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--fontBody);
+  background-color: var(--colorSlate50);
+  color: var(--colorSlate900);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Heading Typography (ป้องกันสระภาษาไทยซ้อน) =============== */
+/* ====================================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fontHeading);
+  line-height: 1.46;
+  color: var(--colorEmerald950);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--fontHeading);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

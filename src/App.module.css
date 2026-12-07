@@ -1,0 +1,122 @@
+/* ====================================== */
+/* =========Code ส่วนของ App Layout Wrapper =============== */
+/* ====================================== */
+.appWrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, var(--colorEmerald950) 0%, var(--colorEmerald800) 100%);
+}
+
+.previewContainer {
+  width: 100%;
+  max-width: 780px;
+  background-color: var(--colorWhite);
+  border-radius: var(--radiusLg);
+  padding: 2.5rem 2rem;
+  box-shadow: var(--shadowElevated);
+  border-top: 6px solid var(--colorGold600);
+  text-align: center;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Status & Header =============== */
+/* ====================================== */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+  font-family: var(--fontHeading);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border-radius: var(--radiusFull);
+  margin-bottom: 1.5rem;
+}
+
+.headerBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.logoFallback {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.mainTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.subTitle {
+  font-size: 0.95rem;
+  color: var(--colorSlate500);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Stats Preview Grid =============== */
+/* ====================================== */
+.statsSummaryCard {
+  background-color: var(--colorSlate50);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusMd);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.statsHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--fontHeading);
+  font-weight: 600;
+  color: var(--colorEmerald800);
+  margin-bottom: 1.25rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.statItem {
+  background-color: var(--colorWhite);
+  padding: 1rem;
+  border-radius: var(--radiusSm);
+  border: 1px solid var(--colorSlate200);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.statNumber {
+  font-family: var(--fontHeading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--colorEmerald700);
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: var(--colorSlate700);
+}
+
+.previewFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--colorSlate500);
+}

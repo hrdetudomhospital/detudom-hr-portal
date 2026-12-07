@@ -1,0 +1,567 @@
+/* ====================================== */
+/* =========Code ส่วนของ Admin Layout & Top Bar =============== */
+/* ====================================== */
+.adminWrapper {
+  min-height: 100vh;
+  background-color: var(--colorSlate50);
+  padding-bottom: 3rem;
+}
+
+.adminTopBar {
+  background: linear-gradient(135deg, var(--colorEmerald950) 0%, var(--colorEmerald800) 100%);
+  color: var(--colorWhite);
+  padding: 1.25rem;
+  border-bottom: 4px solid var(--colorGold600);
+}
+
+.adminTopContainer {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adminBrandGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.backSiteBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radiusMd);
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--colorWhite);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.backSiteBtn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.adminPageTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--colorWhite);
+}
+
+.adminPageSubtitle {
+  font-size: 0.85rem;
+  color: var(--colorGold300);
+}
+
+.dbBadgeSupabase,
+.dbBadgeLocal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radiusFull);
+  font-family: var(--fontHeading);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.dbBadgeSupabase {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.dbBadgeLocal {
+  background-color: var(--colorGold50);
+  color: #854d0e;
+  border: 1px solid var(--colorGold500);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Main Container & Auto-Expire Simulator =============== */
+/* ====================================== */
+.adminMainContainer {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.simulatorCard {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  border-left: 5px solid var(--colorGold600);
+  border-radius: var(--radiusMd);
+  padding: 1.15rem 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadowCard);
+}
+
+.simulatorInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.simulatorIconBox {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorGold50);
+  color: #b45309;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.simulatorTitle {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.simulatorDesc {
+  font-size: 0.86rem;
+  color: var(--colorSlate500);
+}
+
+.simulatorControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.datePickerInput {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusSm);
+  font-family: var(--fontBody);
+  font-size: 0.88rem;
+  color: var(--colorSlate900);
+}
+
+.presetDateBtn,
+.presetDateBtnWarn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.52rem 0.85rem;
+  border-radius: var(--radiusSm);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.presetDateBtn {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+}
+
+.presetDateBtnWarn {
+  background-color: var(--colorGold50);
+  color: #92400e;
+  border: 1px solid #fde047;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Admin Tabs & CRUD Panel =============== */
+/* ====================================== */
+.adminTabsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.adminTabBtn,
+.adminTabActive {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: var(--radiusMd);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.adminTabBtn {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorSlate700);
+}
+
+.adminTabActive {
+  background-color: var(--colorEmerald900);
+  color: var(--colorWhite);
+}
+
+.crudPanel {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusLg);
+  padding: 1.5rem;
+  box-shadow: var(--shadowCard);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.panelHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.panelTitle {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.panelSub {
+  font-size: 0.88rem;
+  color: var(--colorSlate500);
+}
+
+.primaryAddBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorEmerald800);
+  color: var(--colorWhite);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.primaryAddBtn:hover {
+  background-color: var(--colorEmerald700);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ CRUD Form Card & Grid Spans =============== */
+/* ====================================== */
+.crudFormCard {
+  background-color: var(--colorSlate50);
+  border: 1px solid var(--colorEmerald600);
+  border-radius: var(--radiusMd);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.formHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--colorSlate200);
+}
+
+.formTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--colorEmerald900);
+}
+
+.iconCloseBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorSlate700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .formGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .spanTwo {
+    grid-column: span 2;
+  }
+}
+
+.formGridTwo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .formGridTwo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.fieldLabel {
+  font-family: var(--fontHeading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--colorSlate700);
+}
+
+.fieldInput,
+.fieldTextarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusSm);
+  background-color: var(--colorWhite);
+  font-family: var(--fontBody);
+  font-size: 0.9rem;
+  color: var(--colorSlate900);
+  line-height: 1.55;
+}
+
+.fieldInput:focus,
+.fieldTextarea:focus {
+  outline: none;
+  border-color: var(--colorEmerald600);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ TCAS 4 Rounds Editor Box =============== */
+/* ====================================== */
+.roundsEditorBox {
+  background-color: var(--colorEmerald50);
+  border: 1px solid #a7f3d0;
+  border-radius: var(--radiusMd);
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.roundsEditorHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--fontHeading);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--colorEmerald900);
+}
+
+.roundsEditorGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .roundsEditorGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.roundEditItem {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusSm);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkboxRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  color: var(--colorSlate700);
+  cursor: pointer;
+}
+
+.formActionsRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  padding-top: 0.5rem;
+}
+
+.cancelBtn {
+  padding: 0.6rem 1.1rem;
+  border-radius: var(--radiusMd);
+  border: 1px solid var(--colorSlate200);
+  background-color: var(--colorWhite);
+  color: var(--colorSlate700);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.saveSubmitBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.25rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorGold600);
+  color: var(--colorEmerald950);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Data Table & Row Actions =============== */
+/* ====================================== */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.adminTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.adminTable th {
+  background-color: var(--colorSlate100);
+  color: var(--colorEmerald950);
+  font-family: var(--fontHeading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 2px solid var(--colorSlate200);
+  white-space: nowrap;
+}
+
+.adminTable td {
+  padding: 0.85rem 0.9rem;
+  border-bottom: 1px solid var(--colorSlate100);
+  vertical-align: middle;
+}
+
+.tableTitleCell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+}
+
+.rowTitleText {
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.rowSubText {
+  font-size: 0.8rem;
+  color: var(--colorSlate500);
+}
+
+.miniAmendedTag {
+  background-color: var(--colorDanger);
+  color: var(--colorWhite);
+  font-family: var(--fontHeading);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radiusFull);
+}
+
+.statusPillOpen,
+.statusPillExpired,
+.statusPillInternal,
+.logActionPill {
+  display: inline-block;
+  font-family: var(--fontHeading);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radiusFull);
+  white-space: nowrap;
+}
+
+.statusPillOpen {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+}
+
+.statusPillExpired {
+  background-color: var(--colorSlate200);
+  color: var(--colorSlate700);
+}
+
+.statusPillInternal {
+  background-color: var(--colorGold50);
+  color: #92400e;
+}
+
+.logActionPill {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.rowActionButtons {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.amendToggleBtn,
+.amendToggleActive,
+.editRowBtn,
+.deleteRowBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.38rem 0.65rem;
+  border-radius: var(--radiusSm);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.amendToggleBtn {
+  background-color: var(--colorSlate100);
+  color: var(--colorSlate700);
+}
+
+.amendToggleActive {
+  background-color: var(--colorDanger);
+  color: var(--colorWhite);
+}
+
+.editRowBtn {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.deleteRowBtn {
+  background-color: var(--colorDangerBg);
+  color: var(--colorDanger);
+}

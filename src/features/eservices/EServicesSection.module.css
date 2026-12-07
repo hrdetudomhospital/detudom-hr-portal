@@ -1,0 +1,285 @@
+/* ====================================== */
+/* =========Code ส่วนของ Layout & Header =============== */
+/* ====================================== */
+.sectionWrapper {
+  padding: 4.25rem 1.25rem;
+  background-color: var(--colorWhite);
+  border-top: 1px solid var(--colorSlate200);
+}
+
+.container {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sectionBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald800);
+  font-family: var(--fontHeading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.sectionTitle {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.sectionSubtitle {
+  font-size: 0.96rem;
+  color: var(--colorSlate500);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Services Grid & Cards =============== */
+/* ====================================== */
+.servicesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+@media (min-width: 640px) {
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .servicesGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.serviceCard {
+  background-color: var(--colorSlate50);
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusLg);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-3px);
+  border-color: var(--colorEmerald600);
+  box-shadow: var(--shadowCard);
+}
+
+.cardTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.iconWrapper {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorEmerald900);
+  color: var(--colorGold300);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.serviceBadge {
+  font-family: var(--fontHeading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorGold50);
+  color: #92400e;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.serviceTitle {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+  line-height: 1.45;
+}
+
+.serviceSubtitle {
+  font-size: 0.86rem;
+  color: var(--colorSlate500);
+  line-height: 1.55;
+}
+
+.actionBtnPrimary,
+.actionBtnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.62rem 1rem;
+  border-radius: var(--radiusMd);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  width: 100%;
+}
+
+.actionBtnPrimary {
+  background-color: var(--colorEmerald800);
+  color: var(--colorWhite);
+}
+
+.actionBtnSecondary {
+  background-color: var(--colorWhite);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorEmerald900);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Modal Request Form =============== */
+/* ====================================== */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(2, 44, 34, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 60;
+}
+
+.modalBox {
+  background-color: var(--colorWhite);
+  border-radius: var(--radiusLg);
+  width: 100%;
+  max-width: 520px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--colorSlate200);
+}
+
+.modalTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+}
+
+.closeModalBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radiusFull);
+  background-color: var(--colorSlate100);
+  color: var(--colorSlate700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.fieldLabel {
+  font-family: var(--fontHeading);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--colorSlate700);
+}
+
+.fieldInput,
+.fieldTextarea {
+  width: 100%;
+  padding: 0.62rem 0.8rem;
+  border: 1px solid var(--colorSlate200);
+  border-radius: var(--radiusMd);
+  font-family: var(--fontBody);
+  font-size: 0.9rem;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.cancelBtn {
+  padding: 0.6rem 1rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorSlate100);
+  color: var(--colorSlate700);
+  font-weight: 600;
+}
+
+.submitBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radiusMd);
+  background-color: var(--colorGold600);
+  color: var(--colorEmerald950);
+  font-weight: 700;
+}
+
+.successBox {
+  text-align: center;
+  padding: 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.successIcon {
+  color: var(--colorEmerald700);
+}
+
+.successNote {
+  font-size: 0.86rem;
+  color: var(--colorSlate500);
+}

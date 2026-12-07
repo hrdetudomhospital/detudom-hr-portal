@@ -1,0 +1,232 @@
+/* ====================================== */
+/* =========Code ส่วนของ Modal Backdrop & Container =============== */
+/* ====================================== */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background-color: rgba(10, 31, 21, 0.8);
+  overscroll-behavior: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.modalContainer {
+  width: 100%;
+  max-width: 860px;
+  max-height: 90vh;
+  overflow: hidden;
+  contain: layout paint;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  border: 1px solid #d1fae5;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Modal Header =============== */
+/* ====================================== */
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem 1.75rem;
+  background: linear-gradient(135deg, #064e3b 0%, #047857 100%);
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.headerTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.headerIconBox {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fde047;
+  flex-shrink: 0;
+}
+
+.modalTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.modalSubtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  color: #d1fae5;
+}
+
+.closeButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.closeButton:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Org Hierarchy Cards =============== */
+/* ====================================== */
+.modalBody {
+  padding: 1.75rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.topDirectorCard {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+  padding: 1.15rem 1.4rem;
+  border-radius: 1rem;
+  background-color: #fefce8;
+  border: 2px solid #facc15;
+}
+
+.hrDivisionCard {
+  width: 100%;
+  max-width: 620px;
+  text-align: center;
+  padding: 1.15rem 1.4rem;
+  border-radius: 1rem;
+  background-color: #ecfdf5;
+  border: 2px solid #10b981;
+}
+
+.connectorLine {
+  width: 2px;
+  height: 24px;
+  background-color: #10b981;
+}
+
+.levelBadge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background-color: #eab308;
+  color: #1f2937;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.levelBadgeGreen {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background-color: #047857;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.nodeTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #064e3b;
+}
+
+.nodeDesc {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ 4 Sub-Units Grid =============== */
+/* ====================================== */
+.subUnitsGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.35rem;
+}
+
+.unitCard {
+  padding: 1.1rem 1.2rem;
+  border-radius: 0.9rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.unitIconBox {
+  width: 34px;
+  height: 34px;
+  border-radius: 0.6rem;
+  background-color: #d1fae5;
+  color: #047857;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.unitTitle {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.unitText {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.footerSummaryNote {
+  width: 100%;
+  margin-top: 1.35rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: 0.75rem;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+@media (max-width: 640px) {
+  .subUnitsGrid {
+    grid-template-columns: 1fr;
+  }
+}

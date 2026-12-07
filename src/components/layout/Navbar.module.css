@@ -1,0 +1,189 @@
+/* ====================================== */
+/* =========Code ส่วนของ Navbar Wrapper & Container =============== */
+/* ====================================== */
+.navbarWrapper {
+  position: sticky;
+  top: 0;
+  z-index: var(--zNavbar);
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--colorSlate200);
+  box-shadow: 0 2px 12px rgba(8, 39, 26, 0.04);
+}
+
+.navbarContainer {
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Brand & Logo Styles =============== */
+/* ====================================== */
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logoFrame {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radiusFull);
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+  border: 2px solid var(--colorGold600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logoFallbackIcon {
+  color: var(--colorGold300);
+}
+
+.brandTextGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandTitle {
+  font-family: var(--fontHeading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--colorEmerald950);
+  line-height: 1.3;
+}
+
+.brandSubtitle {
+  font-size: 0.78rem;
+  color: var(--colorSlate500);
+  line-height: 1.3;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Desktop Navigation Links =============== */
+/* ====================================== */
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+.navLink {
+  font-family: var(--fontHeading);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--colorSlate700);
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--colorEmerald700);
+}
+
+.navLinkWithBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--fontHeading);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--colorEmerald800);
+}
+
+.jobCountBadge {
+  background-color: var(--colorGold500);
+  color: var(--colorEmerald950);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--radiusFull);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Action Buttons & Mobile Drawer =============== */
+/* ====================================== */
+.actionGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.hrPortalButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--colorEmerald900);
+  color: var(--colorWhite);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radiusMd);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.hrPortalButton:hover {
+  background-color: var(--colorEmerald700);
+  transform: translateY(-1px);
+}
+
+.mobileMenuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radiusSm);
+  border: 1px solid var(--colorSlate200);
+  color: var(--colorEmerald950);
+}
+
+@media (min-width: 1024px) {
+  .mobileMenuButton {
+    display: none;
+  }
+}
+
+.mobileNavDrawer {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1.25rem 1.25rem;
+  background-color: var(--colorWhite);
+  border-top: 1px solid var(--colorSlate100);
+  gap: 0.65rem;
+}
+
+.mobileNavLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radiusSm);
+  font-family: var(--fontHeading);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--colorSlate700);
+}
+
+.mobileNavLink:hover {
+  background-color: var(--colorEmerald50);
+  color: var(--colorEmerald900);
+}
